@@ -42,3 +42,9 @@ you can access this by using `Game`
 * `mods` this is all the mods that have been required, any mod can access here to use another mods functions. useful if you create a core mod or community mod with a ton of common functions.
 * `currentGame` is where all the data for the current game is stored, check the **[wiki](https://github.com/Bit-Studios/RPG/wiki/currentGame)** page for currentGame for more info.
 * `eventEmitter` is used to detect when events are ran, for all events check the events **[wiki](https://github.com/Bit-Studios/RPG/wiki/events)** page for more info.
+* `ClientConsole` can be used like console.
+* `Client` client is used for anything to do with the games window.
+  * `windows` is the list of pages in the game that can be used at any time
+    * `ID` is used by `ChangeWindow` when you want to change what page is displayed
+    * `Page` is what the file is called, the files are stored in /public and are created beforehand in a mod file. **/public is cleared on start**
+    * `console` if you add a ClientConsole on the page you will want to set this to true so it gets used, if you set this to false the dev (f12) console will be used when using `ClientConsole.log()`
