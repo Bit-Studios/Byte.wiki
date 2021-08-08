@@ -32,7 +32,7 @@ you can access this by using `Game`
             }
         ],
         addWindow: addWindow(windowObj),       // easy way to add a window (not yet implemented just use Game.Client.windows.push())
-        ChangeWindow: ChangeWindow(windowName) // Changes the current window
+        ChangeWindow: ChangeWindow(windowName) // Changes the current window `exists` is true if the page is found
     }
 
 }
