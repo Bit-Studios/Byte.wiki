@@ -40,5 +40,5 @@ you can access this by using `Game`
 * `dirs` useful dirs for modders since electron does strange stuff and writing out ../../../../ every time does get annoying.
 * `load` this is a list of functions to run on load, you can add functions here in a mods `registar` function to have code ran after all the mods are added. to do this all you need to do is `Game.load.push(somefunction())`.
 * `mods` this is all the mods that have been required, any mod can access here to use another mods functions. useful if you create a core mod or community mod with a ton of common functions.
-* `currentGame` is where all the data for the current game is stored, check the wiki page for currentGame for more info.
-* `eventEmitter` is used to detect when events are ran, for all events check the events wiki page for more info.
+* `currentGame` is where all the data for the current game is stored, check the **[wiki](https://github.com/Bit-Studios/RPG/wiki/currentGame)** page for currentGame for more info.
+* `eventEmitter` is used to detect when events are ran, for all events check the events **[wiki](https://github.com/Bit-Studios/RPG/wiki/events)** page for more info.
