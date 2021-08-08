@@ -3,3 +3,4 @@
 ## player
 
 ## modding
+[Overview](https://github.com/Bit-Studios/RPG/wiki/Modding-overview)
