@@ -48,3 +48,44 @@ you can access this by using `Game`
     * `ID` is used by `ChangeWindow` when you want to change what page is displayed
     * `Page` is what the file is called, the files are stored in /public and are created beforehand in a mod file. **/public is cleared on start**
     * `console` if you add a ClientConsole on the page you will want to set this to true so it gets used, if you set this to false the dev (f12) console will be used when using `ClientConsole.log()`
+
+
+## server
+
+```js
+{
+    dirs:{
+        base:`${__dirname}`,
+        public: `${__dirname}/public`,
+        mods:`${__dirname}/mods`
+    },
+    load: [],
+    mods: {},
+    currentGame: {},
+    eventEmitter: new events.EventEmitter(),
+    ClientConsole:{
+        log: function(text){console.log(text)}
+    },
+    api:{
+        GET:{
+
+        },
+        POST:{
+
+        },
+        PUT:{
+
+        },
+        DELETE:{
+
+        }
+    }
+}
+```
+* `dirs` useful dirs for modders since electron does strange stuff and writing out ../../../../ every time does get annoying.
+* `load` this is a list of functions to run on load, you can add functions here in a mods `registar` function to have code ran after all the mods are added. to do this all you need to do is `Game.load.push(somefunction())`.
+* `mods` this is all the mods that have been required, any mod can access here to use another mods functions. useful if you create a core mod or community mod with a ton of common functions.
+* `currentGame` is where all the data for the current game is stored, check the **[wiki](https://github.com/Bit-Studios/RPG/wiki/currentGame)** page for currentGame for more info.
+* `eventEmitter` is used to detect when events are ran, for all events check the events **[wiki](https://github.com/Bit-Studios/RPG/wiki/events)** page for more info.
+* `ClientConsole` can be used like console.
+* `api` rest api system for user interaction with the server
